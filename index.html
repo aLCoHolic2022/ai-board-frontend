@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>AI Project Monitor — Kinetic Glass</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css?v=24.0">
+  <link rel="stylesheet" href="css/variables.css?v=24.0">
+  <link rel="stylesheet" href="css/layout.css?v=24.0">
+  <link rel="stylesheet" href="css/components.css?v=24.0">
+  <script async src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+  <script async src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+</head>
+<body>
+
+  <aside id="sidebar">
+    <div class="side-logo">AI Monitor</div>
+    <nav class="side-nav">
+      <div class="side-item active" data-route="dashboard"><span class="side-icon">◈</span>仪表盘<span class="side-badge" id="badge-active">0</span></div>
+      <div class="side-item" data-route="projects"><span class="side-icon">◆</span>项目</div>
+      <div class="side-item" data-route="recommendations"><span class="side-icon">◇</span>灵感<span class="side-badge" id="badge-recs">0</span></div>
+    </nav>
+  </aside>
+
+  <header id="topbar">
+    <div class="topbar-left">
+      <span class="topbar-path">MAIN CLUSTER / AI PROJECTS</span>
+      <span class="topbar-title" id="topbar-title">仪表盘</span>
+    </div>
+    <div class="topbar-right">
+      <input type="text" id="global-search" class="topbar-search" placeholder="搜索项目..." autocomplete="off">
+      <span class="topbar-clock" id="header-clock">--</span>
+    </div>
+  </header>
+
+  <main id="app-content"></main>
+
+  <!-- 按依赖顺序加载：基础层 → 数据层 → 视图层 → 应用层 -->
+  <script src="js/animation.js?v=24.0"></script>
+  <script src="js/state.js?v=24.0"></script>
+  <script src="js/components/modal.js?v=24.0"></script>
+  <script src="js/api.js?v=24.0"></script>
+  <script src="js/views/dashboard.js?v=24.0"></script>
+  <script src="js/views/project-list.js?v=24.0"></script>
+  <script src="js/views/project-detail.js?v=24.0"></script>
+  <script src="js/views/recommendation.js?v=24.0"></script>
+  <script src="js/app.js?v=24.0"></script>
+</body>
+</html>
